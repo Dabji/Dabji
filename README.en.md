@@ -249,9 +249,9 @@ Plus my audiovisual side:
 
 | | 🔥 Latest moves | |
 |:---:|:----------------------|:---:|
-| ⭐ | Starred [`renzyxx/WacOS`](https://github.com/renzyxx/WacOS) | 🕓 *17 day(s) ago* |
-| 🐛 | Opened issue [#109](https://github.com/y5ez3g/facadecode/issues/109) in [`y5ez3g/facadecode`](https://github.com/y5ez3g/facadecode) | 🕓 *25 day(s) ago* |
-| 🐛 | Opened issue [#108](https://github.com/y5ez3g/facadecode/issues/108) in [`y5ez3g/facadecode`](https://github.com/y5ez3g/facadecode) | 🕓 *25 day(s) ago* |
+| ⭐ | Starred [`renzyxx/WacOS`](https://github.com/renzyxx/WacOS) | 🕓 *20 day(s) ago* |
+| 🐛 | Opened issue [#109](https://github.com/y5ez3g/facadecode/issues/109) in [`y5ez3g/facadecode`](https://github.com/y5ez3g/facadecode) | 🕓 *28 day(s) ago* |
+| 🐛 | Opened issue [#108](https://github.com/y5ez3g/facadecode/issues/108) in [`y5ez3g/facadecode`](https://github.com/y5ez3g/facadecode) | 🕓 *28 day(s) ago* |
 
 </div>
 <!--END_SECTION:activity-->
