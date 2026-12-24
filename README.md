@@ -4,7 +4,7 @@
 
 🇪🇸 **Español** &nbsp;·&nbsp; [🇺🇸 **English Version**](README.en.md)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+Jr.+%40+Tecnoinform%C3%A1tica+%F0%9F%92%BC;CMO+%26+Co-fundador+%40+Severapp+%F0%9F%8F%86;Est.+Ing.+de+Sistemas+e+Inform%C3%A1tica+%40+UPB+%F0%9F%8E%93;TypeScript+%E2%80%A2+Laravel+%E2%80%A2+Vue+%E2%80%A2+React+%E2%80%A2+Flutter+%E2%80%A2+Java;C%C3%B3digo+%2B+Producto+%2B+Visuales+%F0%9F%9A%80)](https://github.com/Dabji)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Desarrollador+Web+Full-Stack+%40+APROS+%F0%9F%8C%90;Full-Stack+Developer+Jr.+%40+Tecnoinform%C3%A1tica+%F0%9F%92%BC;CMO+%26+Co-fundador+%40+Severapp+%F0%9F%8F%86;Est.+Ing.+de+Sistemas+e+Inform%C3%A1tica+%40+UPB+%F0%9F%8E%93;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+NestJS+%E2%80%A2+Laravel+%E2%80%A2+WordPress;C%C3%B3digo+%2B+Producto+%2B+Visuales+%F0%9F%9A%80)](https://github.com/Dabji)
 
 <a href="https://www.linkedin.com/in/juanordo%C3%B1ezf"><img src="https://skillicons.dev/icons?i=linkedin" width="48" title="LinkedIn — Juan David Ordóñez Ferreira" alt="LinkedIn" /></a>
 &nbsp;
@@ -26,9 +26,10 @@
 
 **Ingeniero en formación, desarrollador en ejercicio y creativo por naturaleza.**
 
-Estudio **Ingeniería de Sistemas e Informática** en la **UPB** mientras trabajo en la
-industria real: software empresarial y financiero de día, una startup ganadora por las
-tardes, y edición de video cuando el editor de código descansa.
+Estudio **Ingeniería de Sistemas e Informática** en la **UPB** y trabajo en la industria real:
+creo sitios web para clientes de LATAM y EE. UU. en **APROS**, software empresarial y financiero
+en **Tecnoinformática**, y una startup ganadora en **Severapp**. En la universidad soy monitor
+académico, y edito video cuando el editor de código descansa.
 
 Mi tesis personal: *un buen ingeniero entiende el producto tanto como el código.*
 
@@ -36,7 +37,26 @@ Mi tesis personal: *un buen ingeniero entiende el producto tanto como el código
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
+
+<a href="https://apros.pe/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/apros-blanco.png" />
+  <img src="assets/apros-color.png" height="44" alt="APROS" />
+</picture>
+</a>
+
+### 🌐 Desarrollo Web
+
+**Desarrollador Web Full-Stack @ [APROS](https://apros.pe/)**
+
+Consultora digital de Perú con más de una década ayudando a empresas de LATAM y EE. UU. Trabajo en remoto desde julio de 2026: sitios headless con WordPress y Next.js, integraciones, rendimiento, SEO técnico y accesibilidad.
+
+`Next.js` `React` `TypeScript`
+`WordPress` `SEO técnico`
+
+</td>
+<td width="50%" valign="top" align="center">
 
 <a href="https://github.com/tecnoinformaticaCO/">
 <picture>
@@ -55,15 +75,16 @@ Casa de software empresarial y financiera. Entré como practicante y me quedé e
 `CI/CD con GitHub Actions`
 
 </td>
-<td width="33%" valign="top" align="center">
-
-<br/>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 
 <a href="https://severapp.com">
-<img src="https://severapp.com/logos/severapp_white_logo.png" height="40" alt="Severapp" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://severapp.com/logos/severapp_white_logo.png" />
+  <img src="https://severapp.com/logos/severapp_primary_logo.png" height="58" alt="Severapp" />
+</picture>
 </a>
-
-<br/>
 
 ### 📈 Producto & Marketing
 
@@ -75,19 +96,19 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 `Growth` `Alianzas` `Eventos`
 
 </td>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 <img src="assets/lideres-upb.png" height="44" title="Líderes UPB" alt="Líderes UPB" />
 &nbsp;
 <img src="assets/misiones-upb.png" height="44" title="Misiones UPB" alt="Misiones UPB" />
 
-### 🤝 Liderazgo & Creatividad
+### 🤝 Universidad & Creatividad
 
-**[Líderes UPB](https://www.upb.edu.co)** — programa de desarrollo integral: habilidades blandas, oratoria y gestión de equipos universitarios.
+**Monitor académico en la [UPB](https://www.upb.edu.co)** — Estructuras de Datos y Paradigmas de Programación.
 
-**Misiones UPB** — voluntariado de impacto social y transformación comunitaria: salir al encuentro del otro.
+**Misiones UPB** — Coordinador de Finanzas del voluntariado.
 
-Y mi lado audiovisual:
+**Líderes UPB** — líder del proyecto social Hogares Claret.
 
 `Edición de video` `CapCut`
 `UX con Figma` `Community Mgmt`
@@ -96,7 +117,9 @@ Y mi lado audiovisual:
 </tr>
 </table>
 
-> 💳 **Proyecto del momento:** el [Simulador de Crédito UPB](https://github.com/Dabji/Simulador-Credito-UPB) — simulador de crédito educativo construido con **Clean Architecture y API RESTful** (React 19 + Node.js + TypeScript), pensado para escalar en el entorno real de la universidad y desplegado con **Nginx, PM2 y RHEL** en infraestructura del CTIC.
+> ⚔️ **Proyecto del momento:** [Nexus Battles VI](https://github.com/Dabji/Nexus-Battle-Web) — un RPG web de batallas por turnos hecho por 18 estudiantes de la UPB: **12 servicios, una aplicación web y la infraestructura en AWS**, en 15 repositorios (React + NestJS + Terraform). Fui **Scrum Master** del Team Alfa. Estuvo publicado durante el curso; hoy se puede recorrer en local.
+>
+> 💳 **También:** el [Simulador de Crédito UPB](https://github.com/Dabji/Simulador-Credito-UPB) — **Clean Architecture y API RESTful** (React 19 + Node.js + TypeScript), desplegado con **Nginx, PM2 y RHEL** en infraestructura del CTIC.
 
 ---
 
@@ -121,27 +144,33 @@ Y mi lado audiovisual:
 <td align="right"><b>🎨 Frontend</b></td>
 <td>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" title="React" alt="React" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="42" title="Next.js" alt="Next.js" />&nbsp;
+<img src="https://skillicons.dev/icons?i=nextjs" width="42" title="Next.js" alt="Next.js" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="42" title="Vue.js" alt="Vue.js" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/astro/astro-original.svg" width="42" title="Astro" alt="Astro" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="42" title="Vite" alt="Vite" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="42" title="TailwindCSS" alt="TailwindCSS" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="42" title="SASS" alt="SASS" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="42" title="HTML5" alt="HTML5" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42" title="CSS3" alt="CSS3" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42" title="CSS3" alt="CSS3" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gatsby/gatsby-original.svg" width="42" title="Gatsby" alt="Gatsby" />&nbsp;
+<img src="https://cdn.simpleicons.org/reactquery" width="42" title="TanStack Query" alt="TanStack Query" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/zustand/zustand-original.svg" width="42" title="Zustand" alt="Zustand" />
 </td>
 </tr>
 <tr>
 <td align="right"><b>⚙️ Backend & APIs</b></td>
 <td>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="42" title="Laravel" alt="Laravel" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" width="42" title="WordPress" alt="WordPress" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="42" title="Node.js" alt="Node.js" />&nbsp;
-<img src="https://cdn.simpleicons.org/express/white" width="42" title="Express" alt="Express" />&nbsp;
+<img src="https://skillicons.dev/icons?i=express" width="42" title="Express" alt="Express" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="42" title="NestJS" alt="NestJS" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="42" title="FastAPI" alt="FastAPI" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="42" title="Spring Boot" alt="Spring Boot" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="42" title=".NET" alt=".NET" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="42" title="Swagger / REST API" alt="Swagger" />&nbsp;
-<img src="https://img.shields.io/badge/SOAP-XML-7aa2f7?style=for-the-badge&labelColor=0d1117" height="28" title="SOAP / Web Services XML" alt="SOAP" />
+<img src="https://img.shields.io/badge/SOAP-XML-7aa2f7?style=for-the-badge&labelColor=0d1117" height="28" title="SOAP / Web Services XML" alt="SOAP" />&nbsp;
+<img src="https://img.shields.io/badge/WebSocket-tiempo_real-7aa2f7?style=for-the-badge&labelColor=0d1117" height="28" title="WebSocket" alt="WebSocket" />
 </td>
 </tr>
 <tr>
@@ -168,6 +197,14 @@ Y mi lado audiovisual:
 </td>
 </tr>
 <tr>
+<td align="right"><b>🧠 IA & Datos</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="42" title="PyTorch" alt="PyTorch" />&nbsp;
+<img src="https://cdn.simpleicons.org/onnx" width="42" title="ONNX" alt="ONNX" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="42" title="scikit-learn" alt="scikit-learn" />
+</td>
+</tr>
+<tr>
 <td align="right"><b>☁️ Cloud & DevOps</b></td>
 <td>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="42" title="Docker" alt="Docker" />&nbsp;
@@ -178,9 +215,11 @@ Y mi lado audiovisual:
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="42" title="Terraform" alt="Terraform" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="42" title="GitHub Actions" alt="GitHub Actions" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="42" title="Nginx" alt="Nginx" />&nbsp;
+<img src="https://cdn.simpleicons.org/caddy" width="42" title="Caddy" alt="Caddy" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pm2/pm2-original.svg" width="42" title="PM2" alt="PM2" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" title="Git" alt="Git" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" width="42" title="Maven" alt="Maven" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" width="42" title="Maven" alt="Maven" />&nbsp;
+<img src="https://img.shields.io/badge/AWS-SQS_%C2%B7_Cognito-7aa2f7?style=for-the-badge&labelColor=0d1117" height="28" title="AWS SQS y Cognito" alt="AWS SQS y Cognito" />
 </td>
 </tr>
 <tr>
@@ -189,7 +228,9 @@ Y mi lado audiovisual:
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" width="42" title="Vitest" alt="Vitest" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="42" title="Jest" alt="Jest" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="42" title="Pytest" alt="Pytest" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="42" title="JUnit 5" alt="JUnit 5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="42" title="JUnit 5" alt="JUnit 5" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="42" title="Playwright" alt="Playwright" />&nbsp;
+<img src="https://img.shields.io/badge/Testcontainers-Docker-7aa2f7?style=for-the-badge&labelColor=0d1117" height="28" title="Testcontainers" alt="Testcontainers" />
 </td>
 </tr>
 <tr>
@@ -225,12 +266,12 @@ Y mi lado audiovisual:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dabji&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true&locale=es" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dabji&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8&locale=es" />
+<img src="assets/cards/stats-es.svg" alt="Estadísticas de GitHub" width="47%" />
+<img src="assets/cards/langs-es.svg" alt="Lenguajes más usados" width="47%" />
 
-<img src="https://streak-stats.demolab.com?user=Dabji&theme=tokyonight&hide_border=true&background=0d1117&locale=es" />
+<img src="assets/cards/streak-es.svg" alt="Racha de contribuciones" width="95%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dabji&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=7aa2f7&line=bb9af7&point=c0caf5&area=true" width="95%" />
+<img src="assets/cards/activity-es.svg" alt="Contribuciones por semana en el último año" width="95%" />
 
 </div>
 
@@ -249,9 +290,14 @@ Y mi lado audiovisual:
 
 | | 🔥 Últimos movimientos | |
 |:---:|:----------------------|:---:|
-| ⭐ | Le dio una estrella a [`renzyxx/WacOS`](https://github.com/renzyxx/WacOS) | 🕓 *hace 20 día(s)* |
-| 🐛 | Abrió el issue [#109](https://github.com/y5ez3g/facadecode/issues/109) en [`y5ez3g/facadecode`](https://github.com/y5ez3g/facadecode) | 🕓 *hace 28 día(s)* |
-| 🐛 | Abrió el issue [#108](https://github.com/y5ez3g/facadecode/issues/108) en [`y5ez3g/facadecode`](https://github.com/y5ez3g/facadecode) | 🕓 *hace 28 día(s)* |
+| 🎉 | Integró [#4](https://github.com/Dabji/apros-react-todo/pull/4), [#2](https://github.com/Dabji/apros-react-todo/pull/2), [#1](https://github.com/Dabji/apros-react-todo/pull/1) en [`Dabji/apros-react-todo`](https://github.com/Dabji/apros-react-todo) | 🕓 *23 dic 2026* |
+| 📦 | Publicó [v1.1.0](https://github.com/Dabji/apros-landing-theme/releases/tag/v1.1.0) en [`Dabji/apros-landing-theme`](https://github.com/Dabji/apros-landing-theme) | 🕓 *23 dic 2026* |
+| 📦 | Publicó [v1.1.0](https://github.com/Dabji/apros-react-todo/releases/tag/v1.1.0) en [`Dabji/apros-react-todo`](https://github.com/Dabji/apros-react-todo) | 🕓 *23 dic 2026* |
+| 🎉 | Integró [#2](https://github.com/Dabji/apros-landing-theme/pull/2), [#3](https://github.com/Dabji/apros-landing-theme/pull/3), [#1](https://github.com/Dabji/apros-landing-theme/pull/1) en [`Dabji/apros-landing-theme`](https://github.com/Dabji/apros-landing-theme) | 🕓 *23 dic 2026* |
+| 🎉 | Integró [#10](https://github.com/Dabji/PixelPets-UPB/pull/10), [#9](https://github.com/Dabji/PixelPets-UPB/pull/9), [#7](https://github.com/Dabji/PixelPets-UPB/pull/7) y 1 más en [`Dabji/PixelPets-UPB`](https://github.com/Dabji/PixelPets-UPB) | 🕓 *23 dic 2026* |
+| 📦 | Publicó [v1.0.0](https://github.com/Dabji/PixelPets-UPB/releases/tag/v1.0.0) en [`Dabji/PixelPets-UPB`](https://github.com/Dabji/PixelPets-UPB) | 🕓 *23 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Account`](https://github.com/Dabji/Nexus-Battle-Account) | 🕓 *22 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Wallet`](https://github.com/Dabji/Nexus-Battle-Wallet) | 🕓 *22 dic 2026* |
 
 </div>
 <!--END_SECTION:activity-->
@@ -264,49 +310,89 @@ Y mi lado audiovisual:
 <!--START_SECTION:projects-->
 <div align="center">
 
-<sub>🔄 Actualizado automáticamente cada 3 días</sub>
+<sub>🔄 Se actualiza cada 3 días</sub>
 
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/Dabji/Veterinaria">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Dabji&repo=Veterinaria&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
+<a href="https://github.com/Dabji/Nexus-Battle-Web"><img src="assets/cards/pin-Nexus-Battle-Web-es.svg" alt="Nexus-Battle-Web" width="100%" /></a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/Dabji/Hegemony-Linear">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Dabji&repo=Hegemony-Linear&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
+<a href="https://github.com/Dabji/Veterinaria"><img src="assets/cards/pin-Veterinaria-es.svg" alt="Veterinaria" width="100%" /></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/Dabji/Turismo-Cali-UPB">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Dabji&repo=Turismo-Cali-UPB&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
+<a href="https://github.com/Dabji/Hegemony-Linear"><img src="assets/cards/pin-Hegemony-Linear-es.svg" alt="Hegemony-Linear" width="100%" /></a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/Dabji/Simulador-Credito-UPB">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Dabji&repo=Simulador-Credito-UPB&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
+<a href="https://github.com/Dabji/Turismo-Cali-UPB"><img src="assets/cards/pin-Turismo-Cali-UPB-es.svg" alt="Turismo-Cali-UPB" width="100%" /></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/Dabji/RailLink">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Dabji&repo=RailLink&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
+<a href="https://github.com/Dabji/Simulador-Credito-UPB"><img src="assets/cards/pin-Simulador-Credito-UPB-es.svg" alt="Simulador-Credito-UPB" width="100%" /></a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/Dabji/PixelPets-UPB">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Dabji&repo=PixelPets-UPB&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
+<a href="https://github.com/Dabji/RailLink"><img src="assets/cards/pin-RailLink-es.svg" alt="RailLink" width="100%" /></a>
 </td>
 </tr>
 </table>
 
 </div>
 <!--END_SECTION:projects-->
+
+---
+
+## 🗂️ Todos los proyectos
+
+<!-- Sección auto-generada cada 3 días por update-readme.yml — no editar a mano -->
+<!--START_SECTION:all-projects-->
+### 🎓 Proyectos UPB
+
+| Proyecto | Qué hace | Lenguajes | ⭐ |
+|:--|:--|:--|:--:|
+| [**Simulador-Credito-UPB**](https://github.com/Dabji/Simulador-Credito-UPB) | 💰Simulador de crédito educativo para la Universidad Pontificia Bolivariana (UPB). Construido con React, Node.js, Clean Architecture y API RESTFul. | TypeScript | 12 |
+| [**Turismo-Cali-UPB**](https://github.com/Dabji/Turismo-Cali-UPB) | 🌊 Ruta 7 Ríos: sistema académico de gestión turística para Santiago de Cali, con landing pública, backend MERN/Prisma y evidencias de infraestructura WAN. | TypeScript | 12 |
+| [**Hegemony-Linear**](https://github.com/Dabji/Hegemony-Linear)<br/>[🌐 Ver demo](https://hegemony-linear.vercel.app) | 🎲 Hegemony Linear: Simulador web hotseat de economía política para Análisis Numérico (UPB), construido con React, FastAPI y Newton-Raphson. | Python, JavaScript | 13 |
+| [**Veterinaria**](https://github.com/Dabji/Veterinaria) | 🐾 Veterinaria SOS: Sistema de gestión clínica (POS, Inventario, Historial). Proyecto MVP de Ingeniería de Software (UPB) desarrollado con JavaFX, JDBC puro y PostgreSQL. | Java | 17 |
+| [**RailLink**](https://github.com/Dabji/RailLink) | 🚂 RailLink: Sistema de Gestión de Trenes (MVC). Proyecto de Estructuras de Datos (UPB) con colecciones y grafos desarrollados 100% desde cero sin java.util. | Java | 12 |
+| [**PixelPets-UPB**](https://github.com/Dabji/PixelPets-UPB)<br/>[🌐 Ver demo](https://dabji.github.io/PixelPets-UPB/) | 🐾 PixelPets: vitrina digital de mascotas coleccionables con búsqueda, filtros por especie y rareza, y orden por precio. React + Vite + Tailwind (UPB) | JavaScript | 6 |
+
+### 🌐 APROS
+
+Las dos partes de la prueba técnica con la que entré a APROS.
+
+| Proyecto | Qué hace | Lenguajes | ⭐ |
+|:--|:--|:--|:--:|
+| [**apros-react-todo**](https://github.com/Dabji/apros-react-todo)<br/>[🌐 Ver demo](https://dabji.github.io/apros-react-todo/) | ✅ APROS To-Do: lista de tareas con progreso y guardado en el navegador. React 19 + Vite + Playwright | CSS, JavaScript | 6 |
+| [**apros-landing-theme**](https://github.com/Dabji/apros-landing-theme)<br/>[🌐 Ver demo](https://dabji.github.io/apros-landing-theme/) | 🌐 APROS Landing: tema de WordPress a medida con filtro y orden de servicios, sin constructores ni frameworks. PHP + JavaScript + Playwright | JavaScript, CSS, PHP | 6 |
+
+### ⚔️ Nexus Battles VI
+
+<details>
+<summary><b>15 repositorios</b></summary>
+
+| Proyecto | Qué hace | Lenguajes | ⭐ |
+|:--|:--|:--|:--:|
+| [**Nexus-Battle-Web**](https://github.com/Dabji/Nexus-Battle-Web) | 🎮 Nexus Battles VI: RPG web con batallas por turnos, misiones, subastas y torneos. React + TypeScript, 15 repositorios (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Account**](https://github.com/Dabji/Nexus-Battle-Account) | 🔐 Account: registro, sesión con segundo factor, roles, sanciones y privacidad de Nexus Battles VI. NestJS + PostgreSQL + Cognito (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Auction**](https://github.com/Dabji/Nexus-Battle-Auction) | 🔨 Auction: subastas en vivo, puja automática y compra inmediata de Nexus Battles VI. NestJS + PostgreSQL + WebSocket (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Catalog**](https://github.com/Dabji/Nexus-Battle-Catalog) | 📚 Catalog: productos, héroes, habilidades y su administración en Nexus Battles VI. NestJS + MongoDB + outbox con SQS (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Chatbot**](https://github.com/Dabji/Nexus-Battle-Chatbot) | 🤖 Chatbot: asistente propio en Python sin LLM (TF-IDF + regresión logística) para Nexus Battles VI. FastAPI + scikit-learn (UPB) | Python | 6 |
+| [**Nexus-Battle-Combat**](https://github.com/Dabji/Nexus-Battle-Combat) | ⚔️ Combat: motor de batallas por turnos con azar verificable, chat en vivo e IA (MCTS + ONNX) de Nexus Battles VI. NestJS + MongoDB (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Commerce**](https://github.com/Dabji/Nexus-Battle-Commerce) | 🛒 Commerce: carrito, pedidos y pago simulado con entrega real por saga en Nexus Battles VI. NestJS + PostgreSQL (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Community**](https://github.com/Dabji/Nexus-Battle-Community) | 💬 Community: comentarios, reseñas, reportes y moderación de Nexus Battles VI. NestJS + PostgreSQL (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Infrastructure**](https://github.com/Dabji/Nexus-Battle-Infrastructure) | ☁️ Infrastructure: AWS con Terraform, contratos entre servicios y 25 decisiones de arquitectura de Nexus Battles VI (UPB) | HCL, JavaScript, Python | 6 |
+| [**Nexus-Battle-Management**](https://github.com/Dabji/Nexus-Battle-Management) | 📋 Management: backlog, historias de usuario, Scrum y métricas de Nexus Battles VI, con 3 equipos y 586 issues (UPB) | — | 6 |
+| [**Nexus-Battle-Missions**](https://github.com/Dabji/Nexus-Battle-Missions) | 🗺️ Missions: misiones por tiempo, dificultades, jefes y reportes de batalla de Nexus Battles VI. NestJS + PostgreSQL (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Notifications**](https://github.com/Dabji/Nexus-Battle-Notifications) | 🔔 Notifications: campana, correos y anuncios de Nexus Battles VI con entrega idempotente. Node.js + TypeScript 7 + SQS (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Player-Inventory**](https://github.com/Dabji/Nexus-Battle-Player-Inventory) | 🎒 Player-Inventory: héroes, equipamiento, experiencia y cofres de Nexus Battles VI. NestJS + MongoDB (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Tournament**](https://github.com/Dabji/Nexus-Battle-Tournament) | 🏆 Tournament: torneos de doble eliminación con inscripción, llaves, transmisión y premios en Nexus Battles VI. NestJS + PostgreSQL (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Wallet**](https://github.com/Dabji/Nexus-Battle-Wallet) | 💰 Wallet: saldo de créditos, reservas, apuestas y libro de movimientos de Nexus Battles VI. NestJS + PostgreSQL (UPB) | TypeScript | 6 |
+
+</details>
+<!--END_SECTION:all-projects-->
 
 ---
 
