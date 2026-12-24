@@ -22,6 +22,8 @@ BOGOTA = timezone(timedelta(hours=-5))
 LANGS = ("es", "en")
 
 NEXUS_WEB = "Nexus-Battle-Web"  # encabeza la lista de su grupo
+TABLERO = "Nexus-Battle-Management"  # no es una app: es el tablero del equipo, al estilo Jira
+DEMOS_FIJAS = {"Simulador-Credito-UPB"}  # se enlazan aunque no respondan desde fuera de la UPB
 UPB = ["Simulador-Credito-UPB", "Turismo-Cali-UPB", "Hegemony-Linear",
        "Veterinaria", "RailLink", "PixelPets-UPB"]
 MAX_ACTIVIDAD = 8
@@ -52,7 +54,7 @@ T = {
         "dias": "días", "dia": "día", "desde": "desde {f}",
         "grafico": "Contribuciones por semana en el último año",
         "cols": "| Proyecto | Qué hace | Lenguajes | ⭐ |", "demo": "Ver demo",
-        "nexus": "Nexus Battles VI", "nexus_n": "{n} repositorios",
+        "nexus": "Nexus Battles VI", "nexus_n": "{n} repositorios de código y el tablero de gestión",
         "apros": "APROS", "apros_n": "Las dos partes de la prueba técnica con la que entré a APROS.",
         "upb": "Proyectos UPB", "otros": "Otros proyectos",
     },
@@ -71,10 +73,15 @@ T = {
         "dias": "days", "dia": "day", "desde": "since {f}",
         "grafico": "Weekly contributions over the last year",
         "cols": "| Project | What it does | Languages | ⭐ |", "demo": "Live demo",
-        "nexus": "Nexus Battles VI", "nexus_n": "{n} repositories",
+        "nexus": "Nexus Battles VI", "nexus_n": "{n} code repositories and the management board",
         "apros": "APROS", "apros_n": "Both halves of the technical test that got me into APROS.",
         "upb": "UPB projects", "otros": "Other projects",
     },
+}
+
+# Reemplaza la descripción de GitHub solo en el README en español
+ES = {
+    TABLERO: "📋 Management: el tablero del equipo al estilo Jira, llevado en GitHub. No es una app: reúne el backlog, las historias de usuario, los sprints y las métricas de 3 equipos, con 586 issues (UPB)",
 }
 
 # Las descripciones de GitHub están en español; si falta una aquí, se usa esa.
@@ -83,7 +90,7 @@ EN = {
     "Nexus-Battle-Combat": "⚔️ Combat: turn-based battle engine with verifiable randomness, live chat and AI (MCTS + ONNX). NestJS + MongoDB (UPB)",
     "Nexus-Battle-Tournament": "🏆 Tournament: double-elimination tournaments with sign-up, brackets, streaming and prizes. NestJS + PostgreSQL (UPB)",
     "Nexus-Battle-Infrastructure": "☁️ Infrastructure: AWS with Terraform, service contracts and 25 architecture decisions (UPB)",
-    "Nexus-Battle-Management": "📋 Management: backlog, user stories, Scrum and metrics, with 3 teams and 586 issues (UPB)",
+    TABLERO: "📋 Management: the team's Jira-style board, run on GitHub. Not an app: it holds the backlog, user stories, sprints and metrics for 3 teams, with 586 issues (UPB)",
     "Nexus-Battle-Auction": "🔨 Auction: live auctions, automatic bidding and buy-it-now. NestJS + PostgreSQL + WebSocket (UPB)",
     "Nexus-Battle-Account": "🔐 Account: sign-up, two-factor sessions, roles, sanctions and privacy. NestJS + PostgreSQL + Cognito (UPB)",
     "Nexus-Battle-Missions": "🗺️ Missions: timed missions, difficulty levels, bosses and battle reports. NestJS + PostgreSQL (UPB)",
@@ -143,7 +150,7 @@ def responde(url):
 
 def cargar():
     u = graphql(f'''{{user(login:"{USER}"){{
-      pullRequests{{totalCount}} issues{{totalCount}}
+      pullRequests{{totalCount}} issues{{totalCount}} followers{{totalCount}}
       contributionsCollection{{contributionYears}}
       repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false){{nodes{{
         name description homepageUrl url stargazerCount forkCount pushedAt
@@ -154,7 +161,7 @@ def cargar():
     anios = u["contributionsCollection"]["contributionYears"]
     partes = "".join(
         f'''a{a}:contributionsCollection(from:"{a}-01-01T00:00:00Z",to:"{a}-12-31T23:59:59Z"){{
-          totalCommitContributions
+          totalCommitContributions totalPullRequestReviewContributions
           contributionCalendar{{weeks{{contributionDays{{date contributionCount}}}}}}}} '''
         for a in anios)
     c = graphql(f'{{user(login:"{USER}"){{{partes}}}}}')
@@ -170,13 +177,15 @@ def cargar():
     with ThreadPoolExecutor(8) as ex:
         abiertas = list(ex.map(lambda r: responde(r["homepageUrl"]), repos))
     for r, abre in zip(repos, abiertas):
-        r["demo"] = r["homepageUrl"] if abre else ""
+        r["demo"] = r["homepageUrl"] if abre or r["name"] in DEMOS_FIJAS else ""
     # Por estrellas; si empatan, por copias (forks) y luego el más reciente
     repos.sort(key=lambda r: (r["stargazerCount"], r["forkCount"], r["pushedAt"]), reverse=True)
     return {
         "repos": repos, "dias": dias,
         "commits": sum(x["totalCommitContributions"] for x in c.values()),
         "prs": u["pullRequests"]["totalCount"], "issues": u["issues"]["totalCount"],
+        "revisiones": sum(x["totalPullRequestReviewContributions"] for x in c.values()),
+        "seguidores": u["followers"]["totalCount"],
     }
 
 
@@ -197,11 +206,13 @@ def num(n, lang):
 
 def descripcion(r, lang):
     base = r["description"] or r["name"]
-    return EN.get(r["name"], base) if lang == "en" else base
+    return (EN if lang == "en" else ES).get(r["name"], base)
 
 
 def lenguajes(r):
     """Hasta 3 lenguajes con al menos el 10 % del código."""
+    if r["name"] == TABLERO:
+        return "GitHub Issues"
     ed = r["languages"]["edges"]
     total = sum(e["size"] for e in ed)
     return ", ".join(e["node"]["name"] for e in ed[:3] if e["size"] >= total / 10) or "—"
@@ -237,16 +248,39 @@ def txt(x, y, s, color=TEXTO, tam=14, peso=400, ancla="start"):
             f'text-anchor="{ancla}">{escape(str(s))}</text>')
 
 
+def nota(d, estrellas):
+    """Misma fórmula de github-readme-stats (calculateRank.js): nota y percentil."""
+    def exp(x):
+        return 1 - 2 ** -x
+
+    def log(x):
+        return x / (1 + x)
+
+    p = 100 * (1 - (2 * exp(d["commits"] / 1000) + 3 * exp(d["prs"] / 50)
+                    + exp(d["issues"] / 25) + exp(d["revisiones"] / 2)
+                    + 4 * log(estrellas / 50) + log(d["seguidores"] / 10)) / 12)
+    niveles = zip((1, 12.5, 25, 37.5, 50, 62.5, 75, 87.5, 100),
+                  ("S", "A+", "A", "A-", "B+", "B", "B-", "C+", "C"))
+    return next(n for tope, n in niveles if p <= tope), p
+
+
 def tarjeta_stats(d, lang):
     t = T[lang]
-    filas = [("★", t["stars"], sum(r["stargazerCount"] for r in d["repos"])),
+    estrellas = sum(r["stargazerCount"] for r in d["repos"])
+    filas = [("★", t["stars"], estrellas),
              ("●", t["commits"], d["commits"]), ("⇄", t["prs"], d["prs"]),
              ("!", t["issues"], d["issues"]), ("▣", t["repos"], len(d["repos"]))]
     c = txt(25, 36, t["stats"], AZUL, 18, 600)
     for i, (ico, nombre, v) in enumerate(filas):
         y = 68 + i * 26
         c += (txt(33, y, ico, DORADO, 15, 700, "middle") + txt(52, y, nombre)
-              + txt(395, y, num(v, lang), MORADO, 15, 700, "end"))
+              + txt(258, y, num(v, lang), MORADO, 15, 700, "end"))
+    nivel, p = nota(d, estrellas)
+    largo = 2 * 3.14159 * 42
+    c += (f'<g fill="none" stroke-width="7"><circle cx="340" cy="112" r="42" stroke="{AZUL}" stroke-opacity=".2"/>'
+          f'<circle cx="340" cy="112" r="42" stroke="{AZUL}" stroke-linecap="round" transform="rotate(-90 340 112)" '
+          f'stroke-dasharray="{largo * (100 - p) / 100:.1f} {largo:.1f}"/></g>'
+          + txt(340, 122, nivel, TEXTO, 28, 700, "middle"))
     return svg(420, 195, t["stats"], c)
 
 
@@ -426,7 +460,7 @@ def actividad(eventos, lang):
 
 
 def destacados(repos):
-    return repos[:6]  # ya vienen ordenados en cargar()
+    return [r for r in repos if r["name"] != TABLERO][:6]  # ya vienen ordenados en cargar()
 
 
 def seccion_destacados(repos, lang):
@@ -451,7 +485,7 @@ def seccion_todos(repos, lang):
         return "\n".join(filas)
 
     nexus = [r for r in repos if "nexus-battles" in r["topics"]]
-    nexus.sort(key=lambda r: (r["name"] != NEXUS_WEB, r["name"]))
+    nexus.sort(key=lambda r: (r["name"] == TABLERO, r["name"] != NEXUS_WEB, r["name"]))
     apros = [r for r in repos if r["name"].startswith("apros-")]
     upb = sorted((r for r in repos if r["name"] in UPB), key=lambda r: UPB.index(r["name"]))
     vistos = {r["name"] for r in nexus + apros + upb}
@@ -460,7 +494,7 @@ def seccion_todos(repos, lang):
     out = [f"### 🎓 {t['upb']}", "", tabla(upb), "",
            f"### 🌐 {t['apros']}", "", t["apros_n"], "", tabla(apros), "",
            f"### ⚔️ {t['nexus']}", "", "<details>",
-           f"<summary><b>{t['nexus_n'].format(n=len(nexus))}</b></summary>", "",
+           f"<summary><b>{t['nexus_n'].format(n=len([r for r in nexus if r["name"] != TABLERO]))}</b></summary>", "",
            tabla(nexus), "", "</details>"]
     if otros:
         out += ["", f"### 📦 {t['otros']}", "", tabla(otros)]

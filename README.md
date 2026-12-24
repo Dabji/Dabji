@@ -6,7 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Desarrollador+Web+Full-Stack+%40+APROS+%F0%9F%8C%90;Full-Stack+Developer+Jr.+%40+Tecnoinform%C3%A1tica+%F0%9F%92%BC;CMO+%26+Co-fundador+%40+Severapp+%F0%9F%8F%86;Est.+Ing.+de+Sistemas+e+Inform%C3%A1tica+%40+UPB+%F0%9F%8E%93;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+NestJS+%E2%80%A2+Laravel+%E2%80%A2+WordPress;C%C3%B3digo+%2B+Producto+%2B+Visuales+%F0%9F%9A%80)](https://github.com/Dabji)
 
-<a href="https://www.linkedin.com/in/juanordo%C3%B1ezf"><img src="https://skillicons.dev/icons?i=linkedin" width="48" title="LinkedIn — Juan David Ordóñez Ferreira" alt="LinkedIn" /></a>&nbsp;<a href="mailto:juanordo1403@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" title="juanordo1403@gmail.com" alt="Gmail" /></a>&nbsp;<a href="https://www.instagram.com/why_ordoo/"><img src="https://skillicons.dev/icons?i=instagram" width="48" title="Instagram — @why_ordoo" alt="Instagram" /></a>&nbsp;<a href="https://www.youtube.com/@dabjiX"><img src="assets/youtube.png" width="48" title="YouTube — @dabjiX" alt="YouTube" /></a>&nbsp;<img src="https://skillicons.dev/icons?i=discord" width="48" title="Discord — dabji." alt="Discord: dabji." />
+<a href="https://www.linkedin.com/in/juanordo%C3%B1ezf"><img src="https://skillicons.dev/icons?i=linkedin" width="48" title="LinkedIn — Juan David Ordóñez Ferreira" alt="LinkedIn" /></a> &nbsp; <a href="mailto:juanordo1403@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" title="juanordo1403@gmail.com" alt="Gmail" /></a> &nbsp; <a href="https://www.instagram.com/why_ordoo/"><img src="https://skillicons.dev/icons?i=instagram" width="48" title="Instagram — @why_ordoo" alt="Instagram" /></a> &nbsp; <a href="https://www.youtube.com/@dabjiX"><img src="assets/youtube.png" width="48" title="YouTube — @dabjiX" alt="YouTube" /></a> &nbsp; <img src="https://skillicons.dev/icons?i=discord" width="48" title="Discord — dabji." alt="Discord: dabji." />
 
 <img src="https://komarev.com/ghpvc/?username=Dabji&style=flat-square&color=bb9af7&labelColor=0d1117&label=Visitas+al+perfil" height="24" />
 
@@ -14,7 +14,7 @@
 
 ## 🚀 Sobre mí
 
-<img align="right" src="assets/sonic.gif" width="240" alt="Sonic corriendo por Green Hill Zone" />
+<img align="right" src="assets/sonic.gif" width="264" alt="Sonic corriendo por Green Hill Zone" />
 
 **Ingeniero en formación, desarrollador en ejercicio y creativo por naturaleza.**
 
@@ -172,7 +172,9 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="42" title="FastAPI" alt="FastAPI" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="42" title="Spring Boot" alt="Spring Boot" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="42" title=".NET" alt=".NET" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="42" title="Swagger / REST API" alt="Swagger" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="42" title="Swagger / REST API" alt="Swagger" />&nbsp;
+<img src="assets/stack/websocket.svg" width="42" title="WebSocket" alt="WebSocket" />&nbsp;
+<img src="assets/stack/xml.svg" width="42" title="SOAP / XML" alt="SOAP / XML" />
 </td>
 </tr>
 <tr>
@@ -214,6 +216,8 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="42" title="Microsoft Azure" alt="Azure" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="42" title="Google Cloud Platform" alt="GCP" />&nbsp;
 <img src="https://skillicons.dev/icons?i=aws" width="42" title="AWS" alt="AWS" />&nbsp;
+<img src="assets/stack/aws-sqs.svg" width="42" title="Amazon SQS" alt="Amazon SQS" />&nbsp;
+<img src="assets/stack/aws-cognito.svg" width="42" title="Amazon Cognito" alt="Amazon Cognito" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="42" title="Terraform" alt="Terraform" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="42" title="GitHub Actions" alt="GitHub Actions" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="42" title="Nginx" alt="Nginx" />&nbsp;
@@ -230,7 +234,8 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="42" title="Jest" alt="Jest" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="42" title="Pytest" alt="Pytest" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="42" title="JUnit 5" alt="JUnit 5" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="42" title="Playwright" alt="Playwright" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="42" title="Playwright" alt="Playwright" />&nbsp;
+<img src="assets/stack/testcontainers.png" width="42" title="Testcontainers" alt="Testcontainers" />
 </td>
 </tr>
 <tr>
@@ -331,7 +336,7 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 
 | Proyecto | Qué hace | Lenguajes | ⭐ |
 |:--|:--|:--|:--:|
-| [**Simulador-Credito-UPB**](https://github.com/Dabji/Simulador-Credito-UPB) | 💰Simulador de crédito educativo para la Universidad Pontificia Bolivariana (UPB). Construido con React, Node.js, Clean Architecture y API RESTFul. | TypeScript | 12 |
+| [**Simulador-Credito-UPB**](https://github.com/Dabji/Simulador-Credito-UPB)<br/>[🌐 Ver demo](https://simuladorfinanciaciondirecta.bucaramanga.upb.edu.co) | 💰Simulador de crédito educativo para la Universidad Pontificia Bolivariana (UPB). Construido con React, Node.js, Clean Architecture y API RESTFul. | TypeScript | 12 |
 | [**Turismo-Cali-UPB**](https://github.com/Dabji/Turismo-Cali-UPB) | 🌊 Ruta 7 Ríos: sistema académico de gestión turística para Santiago de Cali, con landing pública, backend MERN/Prisma y evidencias de infraestructura WAN. | TypeScript | 12 |
 | [**Hegemony-Linear**](https://github.com/Dabji/Hegemony-Linear)<br/>[🌐 Ver demo](https://hegemony-linear.vercel.app) | 🎲 Hegemony Linear: Simulador web hotseat de economía política para Análisis Numérico (UPB), construido con React, FastAPI y Newton-Raphson. | Python, JavaScript | 13 |
 | [**Veterinaria**](https://github.com/Dabji/Veterinaria) | 🐾 Veterinaria SOS: Sistema de gestión clínica (POS, Inventario, Historial). Proyecto MVP de Ingeniería de Software (UPB) desarrollado con JavaFX, JDBC puro y PostgreSQL. | Java | 17 |
@@ -344,13 +349,13 @@ Las dos partes de la prueba técnica con la que entré a APROS.
 
 | Proyecto | Qué hace | Lenguajes | ⭐ |
 |:--|:--|:--|:--:|
-| [**apros-react-todo**](https://github.com/Dabji/apros-react-todo)<br/>[🌐 Ver demo](https://dabji.github.io/apros-react-todo/) | ✅ APROS To-Do: lista de tareas con progreso y guardado en el navegador. React 19 + Vite + Playwright | CSS, JavaScript | 6 |
+| [**apros-react-todo**](https://github.com/Dabji/apros-react-todo)<br/>[🌐 Ver demo](https://dabji.github.io/apros-react-todo/) | ✅ APROS To-Do: lista de tareas con progreso y guardado en el navegador. React 19 + Vite + Playwright | JavaScript, CSS | 6 |
 | [**apros-landing-theme**](https://github.com/Dabji/apros-landing-theme)<br/>[🌐 Ver demo](https://dabji.github.io/apros-landing-theme/) | 🌐 APROS Landing: tema de WordPress a medida con filtro y orden de servicios, sin constructores ni frameworks. PHP + JavaScript + Playwright | JavaScript, CSS, PHP | 6 |
 
 ### ⚔️ Nexus Battles VI
 
 <details>
-<summary><b>15 repositorios</b></summary>
+<summary><b>14 repositorios de código y el tablero de gestión</b></summary>
 
 | Proyecto | Qué hace | Lenguajes | ⭐ |
 |:--|:--|:--|:--:|
@@ -363,12 +368,12 @@ Las dos partes de la prueba técnica con la que entré a APROS.
 | [**Nexus-Battle-Commerce**](https://github.com/Dabji/Nexus-Battle-Commerce) | 🛒 Commerce: carrito, pedidos y pago simulado con entrega real por saga en Nexus Battles VI. NestJS + PostgreSQL (UPB) | TypeScript | 6 |
 | [**Nexus-Battle-Community**](https://github.com/Dabji/Nexus-Battle-Community) | 💬 Community: comentarios, reseñas, reportes y moderación de Nexus Battles VI. NestJS + PostgreSQL (UPB) | TypeScript | 6 |
 | [**Nexus-Battle-Infrastructure**](https://github.com/Dabji/Nexus-Battle-Infrastructure) | ☁️ Infrastructure: AWS con Terraform, contratos entre servicios y 25 decisiones de arquitectura de Nexus Battles VI (UPB) | HCL, JavaScript, Python | 6 |
-| [**Nexus-Battle-Management**](https://github.com/Dabji/Nexus-Battle-Management) | 📋 Management: backlog, historias de usuario, Scrum y métricas de Nexus Battles VI, con 3 equipos y 586 issues (UPB) | — | 6 |
 | [**Nexus-Battle-Missions**](https://github.com/Dabji/Nexus-Battle-Missions) | 🗺️ Missions: misiones por tiempo, dificultades, jefes y reportes de batalla de Nexus Battles VI. NestJS + PostgreSQL (UPB) | TypeScript | 6 |
 | [**Nexus-Battle-Notifications**](https://github.com/Dabji/Nexus-Battle-Notifications) | 🔔 Notifications: campana, correos y anuncios de Nexus Battles VI con entrega idempotente. Node.js + TypeScript 7 + SQS (UPB) | TypeScript | 6 |
 | [**Nexus-Battle-Player-Inventory**](https://github.com/Dabji/Nexus-Battle-Player-Inventory) | 🎒 Player-Inventory: héroes, equipamiento, experiencia y cofres de Nexus Battles VI. NestJS + MongoDB (UPB) | TypeScript | 6 |
 | [**Nexus-Battle-Tournament**](https://github.com/Dabji/Nexus-Battle-Tournament) | 🏆 Tournament: torneos de doble eliminación con inscripción, llaves, transmisión y premios en Nexus Battles VI. NestJS + PostgreSQL (UPB) | TypeScript | 6 |
 | [**Nexus-Battle-Wallet**](https://github.com/Dabji/Nexus-Battle-Wallet) | 💰 Wallet: saldo de créditos, reservas, apuestas y libro de movimientos de Nexus Battles VI. NestJS + PostgreSQL (UPB) | TypeScript | 6 |
+| [**Nexus-Battle-Management**](https://github.com/Dabji/Nexus-Battle-Management) | 📋 Management: el tablero del equipo al estilo Jira, llevado en GitHub. No es una app: reúne el backlog, las historias de usuario, los sprints y las métricas de 3 equipos, con 586 issues (UPB) | GitHub Issues | 6 |
 
 </details>
 <!--END_SECTION:all-projects-->
@@ -395,7 +400,7 @@ Las dos partes de la prueba técnica con la que entré a APROS.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/juanordo%C3%B1ezf"><img src="https://skillicons.dev/icons?i=linkedin" width="52" title="LinkedIn — Juan David Ordóñez Ferreira" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:juanordo1403@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="52" title="juanordo1403@gmail.com" alt="Gmail" /></a>&nbsp;&nbsp;<a href="https://www.instagram.com/why_ordoo/"><img src="https://skillicons.dev/icons?i=instagram" width="52" title="Instagram — @why_ordoo" alt="Instagram" /></a>&nbsp;&nbsp;<a href="https://www.youtube.com/@dabjiX"><img src="assets/youtube.png" width="52" title="YouTube — @dabjiX" alt="YouTube" /></a>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=discord" width="52" title="Discord — dabji." alt="Discord: dabji." />
+<a href="https://www.linkedin.com/in/juanordo%C3%B1ezf"><img src="https://skillicons.dev/icons?i=linkedin" width="52" title="LinkedIn — Juan David Ordóñez Ferreira" alt="LinkedIn" /></a> &nbsp;&nbsp; <a href="mailto:juanordo1403@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="52" title="juanordo1403@gmail.com" alt="Gmail" /></a> &nbsp;&nbsp; <a href="https://www.instagram.com/why_ordoo/"><img src="https://skillicons.dev/icons?i=instagram" width="52" title="Instagram — @why_ordoo" alt="Instagram" /></a> &nbsp;&nbsp; <a href="https://www.youtube.com/@dabjiX"><img src="assets/youtube.png" width="52" title="YouTube — @dabjiX" alt="YouTube" /></a> &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=discord" width="52" title="Discord — dabji." alt="Discord: dabji." />
 
 <table>
 <tr>
