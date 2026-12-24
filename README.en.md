@@ -150,7 +150,7 @@ University marketplace — 🥇 **1st place at La Palanca (ApalancaFest)**, Buca
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" title="React" alt="React" />&nbsp;
 <img src="https://skillicons.dev/icons?i=nextjs" width="42" title="Next.js" alt="Next.js" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="42" title="Vue.js" alt="Vue.js" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/astro/astro-original.svg" width="42" title="Astro" alt="Astro" />&nbsp;
+<img src="https://skillicons.dev/icons?i=astro" width="42" title="Astro" alt="Astro" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="42" title="Vite" alt="Vite" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="42" title="TailwindCSS" alt="TailwindCSS" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="42" title="SASS" alt="SASS" />&nbsp;
@@ -165,7 +165,7 @@ University marketplace — 🥇 **1st place at La Palanca (ApalancaFest)**, Buca
 <td align="right"><b>⚙️ Backend & APIs</b></td>
 <td>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="42" title="Laravel" alt="Laravel" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" width="42" title="WordPress" alt="WordPress" />&nbsp;
+<img src="https://skillicons.dev/icons?i=wordpress" width="42" title="WordPress" alt="WordPress" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="42" title="Node.js" alt="Node.js" />&nbsp;
 <img src="https://skillicons.dev/icons?i=express" width="42" title="Express" alt="Express" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="42" title="NestJS" alt="NestJS" />&nbsp;
@@ -194,7 +194,7 @@ University marketplace — 🥇 **1st place at La Palanca (ApalancaFest)**, Buca
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="42" title="Redis" alt="Redis" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="42" title="Supabase" alt="Supabase" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="42" title="Firestore" alt="Firestore" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" width="42" title="Prisma" alt="Prisma" />&nbsp;
+<img src="https://skillicons.dev/icons?i=prisma" width="42" title="Prisma" alt="Prisma" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sequelize/sequelize-original.svg" width="42" title="Sequelize" alt="Sequelize" />
 </td>
 </tr>
@@ -240,7 +240,7 @@ University marketplace — 🥇 **1st place at La Palanca (ApalancaFest)**, Buca
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" width="42" title="WebStorm" alt="WebStorm" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/phpstorm/phpstorm-original.svg" width="42" title="PhpStorm" alt="PhpStorm" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="42" title="IntelliJ IDEA" alt="IntelliJ" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="42" title="Bash / Terminal" alt="Bash" />&nbsp;
+<img src="https://skillicons.dev/icons?i=bash" width="42" title="Bash / Terminal" alt="Bash" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="42" title="PowerShell" alt="PowerShell" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="42" title="Linux" alt="Linux" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" width="42" title="Windows" alt="Windows" />&nbsp;
