@@ -21,7 +21,7 @@ TARJETAS = RAIZ / "assets" / "cards"
 BOGOTA = timezone(timedelta(hours=-5))
 LANGS = ("es", "en")
 
-FIJO = "Nexus-Battle-Web"  # siempre es el primer proyecto destacado
+NEXUS_WEB = "Nexus-Battle-Web"  # encabeza la lista de su grupo
 UPB = ["Simulador-Credito-UPB", "Turismo-Cali-UPB", "Hegemony-Linear",
        "Veterinaria", "RailLink", "PixelPets-UPB"]
 MAX_ACTIVIDAD = 8
@@ -171,8 +171,8 @@ def cargar():
         abiertas = list(ex.map(lambda r: responde(r["homepageUrl"]), repos))
     for r, abre in zip(repos, abiertas):
         r["demo"] = r["homepageUrl"] if abre else ""
-    repos.sort(key=lambda r: r["pushedAt"], reverse=True)
-    repos.sort(key=lambda r: r["stargazerCount"], reverse=True)
+    # Por estrellas; si empatan, por copias (forks) y luego el más reciente
+    repos.sort(key=lambda r: (r["stargazerCount"], r["forkCount"], r["pushedAt"]), reverse=True)
     return {
         "repos": repos, "dias": dias,
         "commits": sum(x["totalCommitContributions"] for x in c.values()),
@@ -353,6 +353,11 @@ def tarjeta_pin(r, lang):
               + txt(38, 128, pl["name"], GRIS, 13))
         x = 60 + len(pl["name"]) * 8
     c += txt(x, 128, f"★ {r['stargazerCount']}", DORADO, 13)
+    # Icono de fork dibujado: el símbolo no existe en todas las fuentes
+    c += (f'<g transform="translate({x + 48} 117)" fill="none" stroke="{MORADO}" stroke-width="1.4">'
+          '<circle cx="2.5" cy="2.5" r="1.8"/><circle cx="9.5" cy="2.5" r="1.8"/><circle cx="6" cy="10.5" r="1.8"/>'
+          '<path d="M2.5 4.3V5.5Q2.5 6.5 3.5 6.5H8.5Q9.5 6.5 9.5 5.5V4.3M6 6.5V8.7"/></g>'
+          + txt(x + 65, 128, r["forkCount"], MORADO, 13))
     return svg(420, 145, r["name"], c)
 
 
@@ -421,8 +426,7 @@ def actividad(eventos, lang):
 
 
 def destacados(repos):
-    fijo = [r for r in repos if r["name"] == FIJO]
-    return (fijo + [r for r in repos if r["name"] != FIJO])[:6]
+    return repos[:6]  # ya vienen ordenados en cargar()
 
 
 def seccion_destacados(repos, lang):
@@ -447,7 +451,7 @@ def seccion_todos(repos, lang):
         return "\n".join(filas)
 
     nexus = [r for r in repos if "nexus-battles" in r["topics"]]
-    nexus.sort(key=lambda r: (r["name"] != FIJO, r["name"]))
+    nexus.sort(key=lambda r: (r["name"] != NEXUS_WEB, r["name"]))
     apros = [r for r in repos if r["name"].startswith("apros-")]
     upb = sorted((r for r in repos if r["name"] in UPB), key=lambda r: UPB.index(r["name"]))
     vistos = {r["name"] for r in nexus + apros + upb}

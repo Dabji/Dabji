@@ -312,11 +312,11 @@ University marketplace — 🥇 **1st place at La Palanca (ApalancaFest)**, Buca
 
 <sub>🔄 Updated every 3 days</sub>
 
-<a href="https://github.com/Dabji/Nexus-Battle-Web"><img src="assets/cards/pin-Nexus-Battle-Web-en.svg" alt="Nexus-Battle-Web" width="48%" /></a>&nbsp;<a href="https://github.com/Dabji/Veterinaria"><img src="assets/cards/pin-Veterinaria-en.svg" alt="Veterinaria" width="48%" /></a>
+<a href="https://github.com/Dabji/Veterinaria"><img src="assets/cards/pin-Veterinaria-en.svg" alt="Veterinaria" width="48%" /></a>&nbsp;<a href="https://github.com/Dabji/Hegemony-Linear"><img src="assets/cards/pin-Hegemony-Linear-en.svg" alt="Hegemony-Linear" width="48%" /></a>
 
-<a href="https://github.com/Dabji/Hegemony-Linear"><img src="assets/cards/pin-Hegemony-Linear-en.svg" alt="Hegemony-Linear" width="48%" /></a>&nbsp;<a href="https://github.com/Dabji/Turismo-Cali-UPB"><img src="assets/cards/pin-Turismo-Cali-UPB-en.svg" alt="Turismo-Cali-UPB" width="48%" /></a>
+<a href="https://github.com/Dabji/Turismo-Cali-UPB"><img src="assets/cards/pin-Turismo-Cali-UPB-en.svg" alt="Turismo-Cali-UPB" width="48%" /></a>&nbsp;<a href="https://github.com/Dabji/Simulador-Credito-UPB"><img src="assets/cards/pin-Simulador-Credito-UPB-en.svg" alt="Simulador-Credito-UPB" width="48%" /></a>
 
-<a href="https://github.com/Dabji/Simulador-Credito-UPB"><img src="assets/cards/pin-Simulador-Credito-UPB-en.svg" alt="Simulador-Credito-UPB" width="48%" /></a>&nbsp;<a href="https://github.com/Dabji/RailLink"><img src="assets/cards/pin-RailLink-en.svg" alt="RailLink" width="48%" /></a>
+<a href="https://github.com/Dabji/RailLink"><img src="assets/cards/pin-RailLink-en.svg" alt="RailLink" width="48%" /></a>&nbsp;<a href="https://github.com/Dabji/apros-react-todo"><img src="assets/cards/pin-apros-react-todo-en.svg" alt="apros-react-todo" width="48%" /></a>
 
 </div>
 <!--END_SECTION:projects-->
