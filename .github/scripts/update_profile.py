@@ -228,7 +228,7 @@ def svg(w, h, titulo, cuerpo):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
             f'viewBox="0 0 {w} {h}" role="img" aria-label="{escape(titulo, {chr(34): "&quot;"})}">'
             f'<title>{escape(titulo)}</title>'
-            f'<rect width="{w}" height="{h}" rx="8" fill="{FONDO}"/>'
+            f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="8" fill="{FONDO}" stroke="#30363d"/>'
             f'<g font-family="{FUENTE}">{cuerpo}</g></svg>\n')
 
 
@@ -426,12 +426,12 @@ def destacados(repos):
 
 
 def seccion_destacados(repos, lang):
-    celdas = [f'<td align="center" width="50%">\n<a href="{r["url"]}">'
-              f'<img src="assets/cards/pin-{r["name"]}-{lang}.svg" alt="{r["name"]}" width="100%" /></a>\n</td>'
-              for r in destacados(repos)]
-    tr = ["<tr>\n" + "\n".join(celdas[i:i + 2]) + "\n</tr>" for i in range(0, len(celdas), 2)]
+    # Sin tabla: GitHub sombrea las filas pares y se veía un marco tras las tarjetas
+    pins = [f'<a href="{r["url"]}"><img src="assets/cards/pin-{r["name"]}-{lang}.svg" '
+            f'alt="{r["name"]}" width="48%" /></a>' for r in destacados(repos)]
+    filas = ["&nbsp;".join(pins[i:i + 2]) for i in range(0, len(pins), 2)]
     return "\n".join(['<div align="center">', "", f"<sub>🔄 {T[lang]['sub']}</sub>", "",
-                      "<table>", *tr, "</table>", "", "</div>"])
+                      "\n\n".join(filas), "", "</div>"])
 
 
 def seccion_todos(repos, lang):

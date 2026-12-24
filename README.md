@@ -6,15 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Desarrollador+Web+Full-Stack+%40+APROS+%F0%9F%8C%90;Full-Stack+Developer+Jr.+%40+Tecnoinform%C3%A1tica+%F0%9F%92%BC;CMO+%26+Co-fundador+%40+Severapp+%F0%9F%8F%86;Est.+Ing.+de+Sistemas+e+Inform%C3%A1tica+%40+UPB+%F0%9F%8E%93;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+NestJS+%E2%80%A2+Laravel+%E2%80%A2+WordPress;C%C3%B3digo+%2B+Producto+%2B+Visuales+%F0%9F%9A%80)](https://github.com/Dabji)
 
-<a href="https://www.linkedin.com/in/juanordo%C3%B1ezf"><img src="https://skillicons.dev/icons?i=linkedin" width="48" title="LinkedIn — Juan David Ordóñez Ferreira" alt="LinkedIn" /></a>
-&nbsp;
-<a href="mailto:juanordo1403@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" title="juanordo1403@gmail.com" alt="Gmail" /></a>
-&nbsp;
-<a href="https://www.instagram.com/why_ordoo/"><img src="https://skillicons.dev/icons?i=instagram" width="48" title="Instagram — @why_ordoo" alt="Instagram" /></a>
-&nbsp;
-<a href="https://www.youtube.com/@dabjiX"><img src="assets/youtube.png" width="48" title="YouTube — @dabjiX" alt="YouTube" /></a>
-&nbsp;
-<img src="https://skillicons.dev/icons?i=discord" width="48" title="Discord — dabji." alt="Discord: dabji." />
+<a href="https://www.linkedin.com/in/juanordo%C3%B1ezf"><img src="https://skillicons.dev/icons?i=linkedin" width="48" title="LinkedIn — Juan David Ordóñez Ferreira" alt="LinkedIn" /></a>&nbsp;<a href="mailto:juanordo1403@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" title="juanordo1403@gmail.com" alt="Gmail" /></a>&nbsp;<a href="https://www.instagram.com/why_ordoo/"><img src="https://skillicons.dev/icons?i=instagram" width="48" title="Instagram — @why_ordoo" alt="Instagram" /></a>&nbsp;<a href="https://www.youtube.com/@dabjiX"><img src="assets/youtube.png" width="48" title="YouTube — @dabjiX" alt="YouTube" /></a>&nbsp;<img src="https://skillicons.dev/icons?i=discord" width="48" title="Discord — dabji." alt="Discord: dabji." />
 
 <img src="https://komarev.com/ghpvc/?username=Dabji&style=flat-square&color=bb9af7&labelColor=0d1117&label=Visitas+al+perfil" height="24" />
 
@@ -34,10 +26,12 @@ académico, y edito video cuando el editor de código descansa.
 Mi tesis personal: *un buen ingeniero entiende el producto tanto como el código.*
 
 <br clear="right"/>
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
+<br/>
 
 <a href="https://apros.pe/">
 <picture>
@@ -55,8 +49,10 @@ Consultora digital de Perú con más de una década ayudando a empresas de LATAM
 `Next.js` `React` `TypeScript`
 `WordPress` `SEO técnico`
 
+<br/>
 </td>
 <td width="50%" valign="top" align="center">
+<br/>
 
 <a href="https://github.com/tecnoinformaticaCO/">
 <picture>
@@ -74,10 +70,15 @@ Casa de software empresarial y financiera. Entré como practicante y me quedé e
 `Laravel` `Vue.js` `Scrum`
 `CI/CD con GitHub Actions`
 
+<br/>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="50%" valign="top" align="center">
+<br/>
 
 <a href="https://severapp.com">
 <picture>
@@ -95,8 +96,10 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 `Flutter` `Dart` `Firebase`
 `Growth` `Alianzas` `Eventos`
 
+<br/>
 </td>
 <td width="50%" valign="top" align="center">
+<br/>
 
 <img src="assets/lideres-upb.png" height="44" title="Líderes UPB" alt="Líderes UPB" />
 &nbsp;
@@ -113,6 +116,7 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 `Edición de video` `CapCut`
 `UX con Figma` `Community Mgmt`
 
+<br/>
 </td>
 </tr>
 </table>
@@ -168,9 +172,7 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="42" title="FastAPI" alt="FastAPI" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="42" title="Spring Boot" alt="Spring Boot" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="42" title=".NET" alt=".NET" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="42" title="Swagger / REST API" alt="Swagger" />&nbsp;
-<img src="https://img.shields.io/badge/SOAP-XML-7aa2f7?style=for-the-badge&labelColor=0d1117" height="28" title="SOAP / Web Services XML" alt="SOAP" />&nbsp;
-<img src="https://img.shields.io/badge/WebSocket-tiempo_real-7aa2f7?style=for-the-badge&labelColor=0d1117" height="28" title="WebSocket" alt="WebSocket" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="42" title="Swagger / REST API" alt="Swagger" />
 </td>
 </tr>
 <tr>
@@ -218,8 +220,7 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 <img src="https://cdn.simpleicons.org/caddy" width="42" title="Caddy" alt="Caddy" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pm2/pm2-original.svg" width="42" title="PM2" alt="PM2" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" title="Git" alt="Git" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" width="42" title="Maven" alt="Maven" />&nbsp;
-<img src="https://img.shields.io/badge/AWS-SQS_%C2%B7_Cognito-7aa2f7?style=for-the-badge&labelColor=0d1117" height="28" title="AWS SQS y Cognito" alt="AWS SQS y Cognito" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" width="42" title="Maven" alt="Maven" />
 </td>
 </tr>
 <tr>
@@ -229,8 +230,7 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="42" title="Jest" alt="Jest" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="42" title="Pytest" alt="Pytest" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="42" title="JUnit 5" alt="JUnit 5" />&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="42" title="Playwright" alt="Playwright" />&nbsp;
-<img src="https://img.shields.io/badge/Testcontainers-Docker-7aa2f7?style=for-the-badge&labelColor=0d1117" height="28" title="Testcontainers" alt="Testcontainers" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="42" title="Playwright" alt="Playwright" />
 </td>
 </tr>
 <tr>
@@ -312,32 +312,11 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 
 <sub>🔄 Se actualiza cada 3 días</sub>
 
-<table>
-<tr>
-<td align="center" width="50%">
-<a href="https://github.com/Dabji/Nexus-Battle-Web"><img src="assets/cards/pin-Nexus-Battle-Web-es.svg" alt="Nexus-Battle-Web" width="100%" /></a>
-</td>
-<td align="center" width="50%">
-<a href="https://github.com/Dabji/Veterinaria"><img src="assets/cards/pin-Veterinaria-es.svg" alt="Veterinaria" width="100%" /></a>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<a href="https://github.com/Dabji/Hegemony-Linear"><img src="assets/cards/pin-Hegemony-Linear-es.svg" alt="Hegemony-Linear" width="100%" /></a>
-</td>
-<td align="center" width="50%">
-<a href="https://github.com/Dabji/Turismo-Cali-UPB"><img src="assets/cards/pin-Turismo-Cali-UPB-es.svg" alt="Turismo-Cali-UPB" width="100%" /></a>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<a href="https://github.com/Dabji/Simulador-Credito-UPB"><img src="assets/cards/pin-Simulador-Credito-UPB-es.svg" alt="Simulador-Credito-UPB" width="100%" /></a>
-</td>
-<td align="center" width="50%">
-<a href="https://github.com/Dabji/RailLink"><img src="assets/cards/pin-RailLink-es.svg" alt="RailLink" width="100%" /></a>
-</td>
-</tr>
-</table>
+<a href="https://github.com/Dabji/Nexus-Battle-Web"><img src="assets/cards/pin-Nexus-Battle-Web-es.svg" alt="Nexus-Battle-Web" width="48%" /></a>&nbsp;<a href="https://github.com/Dabji/Veterinaria"><img src="assets/cards/pin-Veterinaria-es.svg" alt="Veterinaria" width="48%" /></a>
+
+<a href="https://github.com/Dabji/Hegemony-Linear"><img src="assets/cards/pin-Hegemony-Linear-es.svg" alt="Hegemony-Linear" width="48%" /></a>&nbsp;<a href="https://github.com/Dabji/Turismo-Cali-UPB"><img src="assets/cards/pin-Turismo-Cali-UPB-es.svg" alt="Turismo-Cali-UPB" width="48%" /></a>
+
+<a href="https://github.com/Dabji/Simulador-Credito-UPB"><img src="assets/cards/pin-Simulador-Credito-UPB-es.svg" alt="Simulador-Credito-UPB" width="48%" /></a>&nbsp;<a href="https://github.com/Dabji/RailLink"><img src="assets/cards/pin-RailLink-es.svg" alt="RailLink" width="48%" /></a>
 
 </div>
 <!--END_SECTION:projects-->
@@ -416,15 +395,7 @@ Las dos partes de la prueba técnica con la que entré a APROS.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/juanordo%C3%B1ezf"><img src="https://skillicons.dev/icons?i=linkedin" width="52" title="LinkedIn — Juan David Ordóñez Ferreira" alt="LinkedIn" /></a>
-&nbsp;&nbsp;
-<a href="mailto:juanordo1403@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="52" title="juanordo1403@gmail.com" alt="Gmail" /></a>
-&nbsp;&nbsp;
-<a href="https://www.instagram.com/why_ordoo/"><img src="https://skillicons.dev/icons?i=instagram" width="52" title="Instagram — @why_ordoo" alt="Instagram" /></a>
-&nbsp;&nbsp;
-<a href="https://www.youtube.com/@dabjiX"><img src="assets/youtube.png" width="52" title="YouTube — @dabjiX" alt="YouTube" /></a>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=discord" width="52" title="Discord — dabji." alt="Discord: dabji." />
+<a href="https://www.linkedin.com/in/juanordo%C3%B1ezf"><img src="https://skillicons.dev/icons?i=linkedin" width="52" title="LinkedIn — Juan David Ordóñez Ferreira" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:juanordo1403@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="52" title="juanordo1403@gmail.com" alt="Gmail" /></a>&nbsp;&nbsp;<a href="https://www.instagram.com/why_ordoo/"><img src="https://skillicons.dev/icons?i=instagram" width="52" title="Instagram — @why_ordoo" alt="Instagram" /></a>&nbsp;&nbsp;<a href="https://www.youtube.com/@dabjiX"><img src="assets/youtube.png" width="52" title="YouTube — @dabjiX" alt="YouTube" /></a>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=discord" width="52" title="Discord — dabji." alt="Discord: dabji." />
 
 <table>
 <tr>
