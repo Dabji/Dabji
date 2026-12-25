@@ -295,14 +295,14 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 
 | | 🔥 Últimos movimientos | |
 |:---:|:----------------------|:---:|
-| 🎉 | Integró [#4](https://github.com/Dabji/apros-react-todo/pull/4), [#2](https://github.com/Dabji/apros-react-todo/pull/2), [#1](https://github.com/Dabji/apros-react-todo/pull/1) en [`Dabji/apros-react-todo`](https://github.com/Dabji/apros-react-todo) | 🕓 *23 dic 2026* |
-| 📦 | Publicó [v1.1.0](https://github.com/Dabji/apros-landing-theme/releases/tag/v1.1.0) en [`Dabji/apros-landing-theme`](https://github.com/Dabji/apros-landing-theme) | 🕓 *23 dic 2026* |
-| 📦 | Publicó [v1.1.0](https://github.com/Dabji/apros-react-todo/releases/tag/v1.1.0) en [`Dabji/apros-react-todo`](https://github.com/Dabji/apros-react-todo) | 🕓 *23 dic 2026* |
-| 🎉 | Integró [#2](https://github.com/Dabji/apros-landing-theme/pull/2), [#3](https://github.com/Dabji/apros-landing-theme/pull/3), [#1](https://github.com/Dabji/apros-landing-theme/pull/1) en [`Dabji/apros-landing-theme`](https://github.com/Dabji/apros-landing-theme) | 🕓 *23 dic 2026* |
-| 🎉 | Integró [#10](https://github.com/Dabji/PixelPets-UPB/pull/10), [#9](https://github.com/Dabji/PixelPets-UPB/pull/9), [#7](https://github.com/Dabji/PixelPets-UPB/pull/7) y 1 más en [`Dabji/PixelPets-UPB`](https://github.com/Dabji/PixelPets-UPB) | 🕓 *23 dic 2026* |
-| 📦 | Publicó [v1.0.0](https://github.com/Dabji/PixelPets-UPB/releases/tag/v1.0.0) en [`Dabji/PixelPets-UPB`](https://github.com/Dabji/PixelPets-UPB) | 🕓 *23 dic 2026* |
-| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Account`](https://github.com/Dabji/Nexus-Battle-Account) | 🕓 *22 dic 2026* |
-| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Wallet`](https://github.com/Dabji/Nexus-Battle-Wallet) | 🕓 *22 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Combat`](https://github.com/Dabji/Nexus-Battle-Combat) | 🕓 *23 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Web`](https://github.com/Dabji/Nexus-Battle-Web) | 🕓 *23 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Tournament`](https://github.com/Dabji/Nexus-Battle-Tournament) | 🕓 *23 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Auction`](https://github.com/Dabji/Nexus-Battle-Auction) | 🕓 *23 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Missions`](https://github.com/Dabji/Nexus-Battle-Missions) | 🕓 *23 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Infrastructure`](https://github.com/Dabji/Nexus-Battle-Infrastructure) | 🕓 *23 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Community`](https://github.com/Dabji/Nexus-Battle-Community) | 🕓 *23 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Player-Inventory`](https://github.com/Dabji/Nexus-Battle-Player-Inventory) | 🕓 *23 dic 2026* |
 
 </div>
 <!--END_SECTION:activity-->

@@ -295,14 +295,14 @@ University marketplace — 🥇 **1st place at La Palanca (ApalancaFest)**, Buca
 
 | | 🔥 Latest moves | |
 |:---:|:----------------------|:---:|
-| 🎉 | Merged [#4](https://github.com/Dabji/apros-react-todo/pull/4), [#2](https://github.com/Dabji/apros-react-todo/pull/2), [#1](https://github.com/Dabji/apros-react-todo/pull/1) in [`Dabji/apros-react-todo`](https://github.com/Dabji/apros-react-todo) | 🕓 *Dec 23, 2026* |
-| 📦 | Released [v1.1.0](https://github.com/Dabji/apros-landing-theme/releases/tag/v1.1.0) in [`Dabji/apros-landing-theme`](https://github.com/Dabji/apros-landing-theme) | 🕓 *Dec 23, 2026* |
-| 📦 | Released [v1.1.0](https://github.com/Dabji/apros-react-todo/releases/tag/v1.1.0) in [`Dabji/apros-react-todo`](https://github.com/Dabji/apros-react-todo) | 🕓 *Dec 23, 2026* |
-| 🎉 | Merged [#2](https://github.com/Dabji/apros-landing-theme/pull/2), [#3](https://github.com/Dabji/apros-landing-theme/pull/3), [#1](https://github.com/Dabji/apros-landing-theme/pull/1) in [`Dabji/apros-landing-theme`](https://github.com/Dabji/apros-landing-theme) | 🕓 *Dec 23, 2026* |
-| 🎉 | Merged [#10](https://github.com/Dabji/PixelPets-UPB/pull/10), [#9](https://github.com/Dabji/PixelPets-UPB/pull/9), [#7](https://github.com/Dabji/PixelPets-UPB/pull/7) and 1 more in [`Dabji/PixelPets-UPB`](https://github.com/Dabji/PixelPets-UPB) | 🕓 *Dec 23, 2026* |
-| 📦 | Released [v1.0.0](https://github.com/Dabji/PixelPets-UPB/releases/tag/v1.0.0) in [`Dabji/PixelPets-UPB`](https://github.com/Dabji/PixelPets-UPB) | 🕓 *Dec 23, 2026* |
-| ⚡ | Pushed changes to [`Dabji/Nexus-Battle-Account`](https://github.com/Dabji/Nexus-Battle-Account) | 🕓 *Dec 22, 2026* |
-| ⚡ | Pushed changes to [`Dabji/Nexus-Battle-Wallet`](https://github.com/Dabji/Nexus-Battle-Wallet) | 🕓 *Dec 22, 2026* |
+| ⚡ | Pushed changes to [`Dabji/Nexus-Battle-Combat`](https://github.com/Dabji/Nexus-Battle-Combat) | 🕓 *Dec 23, 2026* |
+| ⚡ | Pushed changes to [`Dabji/Nexus-Battle-Web`](https://github.com/Dabji/Nexus-Battle-Web) | 🕓 *Dec 23, 2026* |
+| ⚡ | Pushed changes to [`Dabji/Nexus-Battle-Tournament`](https://github.com/Dabji/Nexus-Battle-Tournament) | 🕓 *Dec 23, 2026* |
+| ⚡ | Pushed changes to [`Dabji/Nexus-Battle-Auction`](https://github.com/Dabji/Nexus-Battle-Auction) | 🕓 *Dec 23, 2026* |
+| ⚡ | Pushed changes to [`Dabji/Nexus-Battle-Missions`](https://github.com/Dabji/Nexus-Battle-Missions) | 🕓 *Dec 23, 2026* |
+| ⚡ | Pushed changes to [`Dabji/Nexus-Battle-Infrastructure`](https://github.com/Dabji/Nexus-Battle-Infrastructure) | 🕓 *Dec 23, 2026* |
+| ⚡ | Pushed changes to [`Dabji/Nexus-Battle-Community`](https://github.com/Dabji/Nexus-Battle-Community) | 🕓 *Dec 23, 2026* |
+| ⚡ | Pushed changes to [`Dabji/Nexus-Battle-Player-Inventory`](https://github.com/Dabji/Nexus-Battle-Player-Inventory) | 🕓 *Dec 23, 2026* |
 
 </div>
 <!--END_SECTION:activity-->
