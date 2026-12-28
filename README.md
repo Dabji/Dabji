@@ -295,14 +295,14 @@ Marketplace universitario — 🥇 **1er lugar en La Palanca (ApalancaFest)**, C
 
 | | 🔥 Últimos movimientos | |
 |:---:|:----------------------|:---:|
+| ⚡ | Subió cambios a [`Dabji/apros-react-todo`](https://github.com/Dabji/apros-react-todo) | 🕓 *23 dic 2026* |
+| ⚡ | Subió cambios a [`Dabji/apros-landing-theme`](https://github.com/Dabji/apros-landing-theme) | 🕓 *23 dic 2026* |
 | ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Combat`](https://github.com/Dabji/Nexus-Battle-Combat) | 🕓 *23 dic 2026* |
 | ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Web`](https://github.com/Dabji/Nexus-Battle-Web) | 🕓 *23 dic 2026* |
 | ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Tournament`](https://github.com/Dabji/Nexus-Battle-Tournament) | 🕓 *23 dic 2026* |
 | ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Auction`](https://github.com/Dabji/Nexus-Battle-Auction) | 🕓 *23 dic 2026* |
 | ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Missions`](https://github.com/Dabji/Nexus-Battle-Missions) | 🕓 *23 dic 2026* |
 | ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Infrastructure`](https://github.com/Dabji/Nexus-Battle-Infrastructure) | 🕓 *23 dic 2026* |
-| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Community`](https://github.com/Dabji/Nexus-Battle-Community) | 🕓 *23 dic 2026* |
-| ⚡ | Subió cambios a [`Dabji/Nexus-Battle-Player-Inventory`](https://github.com/Dabji/Nexus-Battle-Player-Inventory) | 🕓 *23 dic 2026* |
 
 </div>
 <!--END_SECTION:activity-->
